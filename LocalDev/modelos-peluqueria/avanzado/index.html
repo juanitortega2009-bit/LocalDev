@@ -1,0 +1,680 @@
+<!doctype html>
+<html lang="es" class="no-js">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nácar Studio — Peluquería en Cádiz</title>
+  <meta name="description" content="Nácar Studio, peluquería en el centro de Cádiz. Corte, color y cuidado del cabello. Reserva tu cita online y consulta el horario en tiempo real." />
+  <meta name="theme-color" content="#140E0C" />
+  <meta property="og:title" content="Nácar Studio — Peluquería en Cádiz" />
+  <meta property="og:description" content="Corte, color y cuidado. Reserva tu cita online." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?auto=format&fit=crop&w=1200&q=70" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23140E0C'/%3E%3Ctext x='32' y='45' font-family='Georgia' font-style='italic' font-size='38' text-anchor='middle' fill='%23D9A07C'%3EN%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500&display=swap" />
+  <link rel="stylesheet" href="styles.css?v=20261112" />
+  <link rel="stylesheet" href="avanzado.css?v=20261112" />
+  <script defer src="lib/manifest.js?v=20261112"></script>
+  <script defer src="main.js?v=20261112"></script>
+  <script defer src="avanzado.js?v=20261112"></script>
+</head>
+<body>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" data-nav>
+    <a href="#inicio" class="nav__logo">Nácar <i>Studio</i></a>
+    <nav class="nav__links" aria-label="Principal">
+      <a href="#estudio" data-navlink>Estudio</a>
+      <a href="#servicios" data-navlink>Servicios</a>
+      <a href="#equipo" data-navlink>Equipo</a>
+      <a href="#horario" data-navlink>Horario</a>
+      <a href="#tienda" data-navlink>Tienda</a>
+      <a href="#contacto" data-navlink>Contacto</a>
+    </nav>
+    <div class="nav__right">
+      <span class="nav__status" data-status-mini><i class="dot"></i><span>Horario</span></span>
+      <button type="button" class="cart-btn" aria-label="Abrir carrito" data-cart-open>Carrito <b data-cart-count>0</b></button>
+      <a href="#cita" class="btn btn--ghost btn--sm">Pedir cita</a>
+      <button class="nav__burger" type="button" aria-label="Abrir menú" aria-expanded="false" data-burger><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="menu" data-menu hidden>
+    <nav aria-label="Menú móvil">
+      <a href="#estudio">Estudio</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#equipo">Equipo</a>
+      <a href="#galeria">Trabajos</a>
+      <a href="#horario">Horario</a>
+      <a href="#cita">Pedir cita</a>
+      <a href="#bonos">Bonos y regalos</a>
+      <a href="#tienda">Tienda</a>
+      <a href="#agenda">Agenda</a>
+      <a href="#diagnostico">Diagnóstico</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </div>
+
+  <!-- Oferta programada: aparece sola en su fecha -->
+  <a href="#tienda" class="offer-bar" data-offer-bar hidden></a>
+
+  <aside class="side-label" aria-hidden="true">Nácar Studio — Nº 01 — Cádiz centro</aside>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="inicio">
+      <div class="hero__media" data-parallax>
+        <img src="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?auto=format&fit=crop&w=1800&q=72" alt="Interior del estudio con tocadores y espejos redondos" fetchpriority="high" />
+      </div>
+      <div class="hero__shade"></div>
+
+      <div class="hero__lockup">
+        <p class="hero__tag reveal">Corte, color y cuidado — desde 2014</p>
+        <h1 class="hero__word" aria-label="Nácar">
+          <span class="hero__line">Ná</span><span class="hero__line">car</span>
+        </h1>
+      </div>
+
+      <div class="hero__card reveal">
+        <p class="hero__card-title">Un estudio pequeño en el centro de Cádiz. Pocas sillas, mucho tiempo para cada cabeza.</p>
+        <hr class="dash" />
+        <div class="hero__live" data-status-card>
+          <span class="dot"></span>
+          <div>
+            <strong data-status-label>Consultando horario…</strong>
+            <span data-status-sub>Calle del Ejemplo 8</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#cita" class="hero__book reveal">
+        <span class="hero__book-k">Reserva online</span>
+        <span class="hero__book-t">Pedir cita</span>
+        <span class="hero__book-n" data-next-slot>Elige día y hora en 1 minuto</span>
+        <span class="hero__book-arrow" aria-hidden="true">→</span>
+      </a>
+
+      <a href="#estudio" class="hero__scroll" aria-label="Bajar">Desliza</a>
+    </section>
+
+    <!-- ============ REVEAL / ESTUDIO ============ -->
+    <section class="void" id="estudio" data-scissors-section>
+      <div class="void__grid">
+        <div class="void__left">
+          <p class="label reveal">01 — El estudio</p>
+          <h2 class="h-heading reveal">No es solo<br />un corte.</h2>
+          <hr class="dash reveal" />
+          <ul class="facts reveal">
+            <li><span>12</span> años en el barrio</li>
+            <li><span>4</span> sillas, sin prisas</li>
+            <li><span>4,9</span> valoración media</li>
+          </ul>
+        </div>
+        <div class="void__object" aria-hidden="true">
+          <svg class="scissors" viewBox="0 0 400 400" data-scissors>
+            <defs>
+              <linearGradient id="blade" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#8C776C" />
+                <stop offset=".45" stop-color="#F7E6DA" />
+                <stop offset=".6" stop-color="#E2C3AE" />
+                <stop offset="1" stop-color="#4B3A33" />
+              </linearGradient>
+              <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#F7E6DA" />
+                <stop offset=".5" stop-color="#A88C7D" />
+                <stop offset="1" stop-color="#2E201B" />
+              </linearGradient>
+              <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+                <stop offset="0" stop-color="#2E201B" stop-opacity=".9" />
+                <stop offset="1" stop-color="#140E0C" stop-opacity="0" />
+              </radialGradient>
+            </defs>
+            <circle cx="200" cy="200" r="190" fill="url(#glow)" />
+            <g transform="rotate(32 200 200)">
+              <g class="scissors__half" data-half="a">
+                <path d="M193 206 L190 52 Q196 14 204 40 L210 196 Z" fill="url(#blade)" />
+                <path d="M192 204 Q186 245 176 272" stroke="url(#ring)" stroke-width="13" stroke-linecap="round" fill="none" />
+                <ellipse cx="166" cy="312" rx="28" ry="38" stroke="url(#ring)" stroke-width="12" fill="none" />
+              </g>
+              <g transform="translate(400 0) scale(-1 1)">
+                <g class="scissors__half" data-half="b">
+                  <path d="M193 206 L190 52 Q196 14 204 40 L210 196 Z" fill="url(#blade)" opacity=".92" />
+                  <path d="M192 204 Q186 245 176 272" stroke="url(#ring)" stroke-width="13" stroke-linecap="round" fill="none" />
+                  <ellipse cx="166" cy="312" rx="28" ry="38" stroke="url(#ring)" stroke-width="12" fill="none" />
+                </g>
+              </g>
+              <circle cx="200" cy="200" r="9" fill="#2E201B" stroke="#F7E6DA" stroke-width="2" />
+            </g>
+          </svg>
+        </div>
+        <div class="void__right">
+          <p class="body reveal">Escuchamos antes de cortar. Estudiamos tu tipo de pelo, tu rutina y cuánto tiempo quieres dedicarle por la mañana. Luego cortamos para que el peinado funcione la tercera semana, no solo al salir.</p>
+          <a href="#servicios" class="link reveal">Ver servicios y precios</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICIOS ============ -->
+    <section class="section" id="servicios">
+      <div class="section__head">
+        <p class="label reveal">02 — Servicios</p>
+        <h2 class="h-display reveal">Carta de<br />servicios.</h2>
+        <p class="body body--sm reveal">Precios finales con IVA. El precio de color puede variar según largo y cantidad de pelo; te lo confirmamos en el diagnóstico.</p>
+      </div>
+
+      <div class="tabs reveal" role="tablist" data-tabs>
+        <button class="pill is-active" role="tab" aria-selected="true" data-tab="all">Todo</button>
+        <button class="pill" role="tab" aria-selected="false" data-tab="corte">Corte</button>
+        <button class="pill" role="tab" aria-selected="false" data-tab="color">Color</button>
+        <button class="pill" role="tab" aria-selected="false" data-tab="cuidado">Cuidado</button>
+        <button class="pill" role="tab" aria-selected="false" data-tab="barberia">Barbería</button>
+        <button class="pill" role="tab" aria-selected="false" data-tab="eventos">Eventos</button>
+      </div>
+
+      <ul class="services" data-services>
+        <li class="svc" data-cat="corte" data-service="corte-mujer" data-name="Corte y peinado" data-duration="60" data-price="38">
+          <span class="svc__name">Corte y peinado</span>
+          <span class="svc__desc">Diagnóstico, lavado con masaje, corte y secado.</span>
+          <span class="svc__time">60 min</span><span class="svc__price">38 €</span>
+          <button class="svc__book" type="button" data-book="corte-mujer">Reservar</button>
+        </li>
+        <li class="svc" data-cat="corte" data-service="corte-hombre" data-name="Corte caballero" data-duration="30" data-price="22">
+          <span class="svc__name">Corte caballero</span>
+          <span class="svc__desc">Tijera o máquina, lavado y acabado con producto.</span>
+          <span class="svc__time">30 min</span><span class="svc__price">22 €</span>
+          <button class="svc__book" type="button" data-book="corte-hombre">Reservar</button>
+        </li>
+        <li class="svc" data-cat="corte" data-service="corte-infantil" data-name="Corte infantil" data-duration="30" data-price="16">
+          <span class="svc__name">Corte infantil</span>
+          <span class="svc__desc">Hasta 12 años. Con paciencia y sin prisa.</span>
+          <span class="svc__time">30 min</span><span class="svc__price">16 €</span>
+          <button class="svc__book" type="button" data-book="corte-infantil">Reservar</button>
+        </li>
+        <li class="svc" data-cat="corte" data-service="peinado" data-name="Lavado y peinado" data-duration="30" data-price="20">
+          <span class="svc__name">Lavado y peinado</span>
+          <span class="svc__desc">Secado liso, ondas o recogido sencillo.</span>
+          <span class="svc__time">30 min</span><span class="svc__price">20 €</span>
+          <button class="svc__book" type="button" data-book="peinado">Reservar</button>
+        </li>
+        <li class="svc" data-cat="color" data-service="color-raiz" data-name="Color de raíz" data-duration="90" data-price="45">
+          <span class="svc__name">Color de raíz</span>
+          <span class="svc__desc">Retoque de raíz con tinte sin amoniaco y peinado.</span>
+          <span class="svc__time">90 min</span><span class="svc__price">45 €</span>
+          <button class="svc__book" type="button" data-book="color-raiz">Reservar</button>
+        </li>
+        <li class="svc" data-cat="color" data-service="mechas" data-name="Mechas balayage" data-duration="180" data-price="95">
+          <span class="svc__name">Mechas balayage</span>
+          <span class="svc__desc">Aclarado a mano alzada, matiz y tratamiento protector.</span>
+          <span class="svc__time">180 min</span><span class="svc__price">desde 95 €</span>
+          <button class="svc__book" type="button" data-book="mechas">Reservar</button>
+        </li>
+        <li class="svc" data-cat="color" data-service="matiz" data-name="Baño de color" data-duration="60" data-price="35">
+          <span class="svc__name">Baño de color</span>
+          <span class="svc__desc">Brillo y matiz sin compromiso. Dura de 4 a 6 semanas.</span>
+          <span class="svc__time">60 min</span><span class="svc__price">35 €</span>
+          <button class="svc__book" type="button" data-book="matiz">Reservar</button>
+        </li>
+        <li class="svc" data-cat="cuidado" data-service="keratina" data-name="Alisado de keratina" data-duration="150" data-price="120">
+          <span class="svc__name">Alisado de keratina</span>
+          <span class="svc__desc">Sin formol. Reduce el encrespado hasta 4 meses.</span>
+          <span class="svc__time">150 min</span><span class="svc__price">desde 120 €</span>
+          <button class="svc__book" type="button" data-book="keratina">Reservar</button>
+        </li>
+        <li class="svc" data-cat="cuidado" data-service="ritual" data-name="Ritual de hidratación" data-duration="45" data-price="30">
+          <span class="svc__name">Ritual de hidratación</span>
+          <span class="svc__desc">Mascarilla con vapor, masaje craneal y secado.</span>
+          <span class="svc__time">45 min</span><span class="svc__price">30 €</span>
+          <button class="svc__book" type="button" data-book="ritual">Reservar</button>
+        </li>
+        <li class="svc" data-cat="barberia" data-service="barba" data-name="Arreglo de barba" data-duration="30" data-price="15">
+          <span class="svc__name">Arreglo de barba</span>
+          <span class="svc__desc">Perfilado a navaja, toalla caliente y aceite.</span>
+          <span class="svc__time">30 min</span><span class="svc__price">15 €</span>
+          <button class="svc__book" type="button" data-book="barba">Reservar</button>
+        </li>
+        <li class="svc" data-cat="barberia" data-service="corte-barba" data-name="Corte + barba" data-duration="60" data-price="32">
+          <span class="svc__name">Corte + barba</span>
+          <span class="svc__desc">El servicio completo de barbería.</span>
+          <span class="svc__time">60 min</span><span class="svc__price">32 €</span>
+          <button class="svc__book" type="button" data-book="corte-barba">Reservar</button>
+        </li>
+        <li class="svc" data-cat="eventos" data-service="recogido" data-name="Recogido de evento" data-duration="60" data-price="45">
+          <span class="svc__name">Recogido de evento</span>
+          <span class="svc__desc">Bodas, graduaciones e invitadas. Prueba previa opcional.</span>
+          <span class="svc__time">60 min</span><span class="svc__price">45 €</span>
+          <button class="svc__book" type="button" data-book="recogido">Reservar</button>
+        </li>
+        <li class="svc" data-cat="eventos" data-service="novia" data-name="Novia — prueba y día" data-duration="120" data-price="180">
+          <span class="svc__name">Novia — prueba y día</span>
+          <span class="svc__desc">Prueba en el estudio y peinado el día de la boda.</span>
+          <span class="svc__time">120 min</span><span class="svc__price">desde 180 €</span>
+          <button class="svc__book" type="button" data-book="novia">Reservar</button>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ============ EQUIPO ============ -->
+    <section class="section" id="equipo">
+      <div class="section__head">
+        <p class="label reveal">03 — Equipo</p>
+        <h2 class="h-display reveal">Cuatro manos,<br />ocho tijeras.</h2>
+      </div>
+      <div class="team">
+        <article class="member reveal" data-stylist="lucia" data-name="Lucía">
+          <div class="member__mono">L</div>
+          <h3 class="member__name">Lucía Ortega</h3>
+          <p class="member__role">Fundadora — Color y balayage</p>
+          <hr class="dash" />
+          <p class="member__bio">Formada en Londres. Si quieres rubio sin que se note el esfuerzo, es ella.</p>
+        </article>
+        <article class="member reveal" data-stylist="marco" data-name="Marco">
+          <div class="member__mono">M</div>
+          <h3 class="member__name">Marco Rey</h3>
+          <p class="member__role">Corte y barbería</p>
+          <hr class="dash" />
+          <p class="member__bio">Fade, tijera clásica y navaja. Doce minutos de conversación incluidos.</p>
+        </article>
+        <article class="member reveal" data-stylist="ines" data-name="Inés">
+          <div class="member__mono">I</div>
+          <h3 class="member__name">Inés Valdés</h3>
+          <p class="member__role">Corte de autor — Pelo rizado</p>
+          <hr class="dash" />
+          <p class="member__bio">Corta en seco, rizo a rizo. Especialista en método curly.</p>
+        </article>
+        <article class="member reveal" data-stylist="sara" data-name="Sara">
+          <div class="member__mono">S</div>
+          <h3 class="member__name">Sara Gil</h3>
+          <p class="member__role">Recogidos y novias</p>
+          <hr class="dash" />
+          <p class="member__bio">Más de 300 bodas. Trae una foto y la mejoramos juntas.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ GALERÍA ============ -->
+    <section class="section section--flush" id="galeria">
+      <div class="section__head">
+        <p class="label reveal">04 — Trabajos</p>
+        <h2 class="h-display reveal">Hecho en<br />esta silla.</h2>
+      </div>
+      <div class="gallery">
+        <figure class="g g--tall reveal"><img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=900&q=70" alt="Melena con balayage miel" loading="lazy" /><figcaption>Balayage</figcaption></figure>
+        <figure class="g reveal"><img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=700&q=70" alt="Degradado con dibujo" loading="lazy" /><figcaption>Barbería</figcaption></figure>
+        <figure class="g reveal"><img src="https://images.unsplash.com/photo-1492106087820-71f1a00d2b11?auto=format&fit=crop&w=700&q=70" alt="Color lila pastel" loading="lazy" /><figcaption>Color fantasía</figcaption></figure>
+        <figure class="g g--wide reveal"><img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1300&q=70" alt="Interior luminoso del estudio" loading="lazy" /><figcaption>El estudio</figcaption></figure>
+        <figure class="g reveal"><img src="https://images.unsplash.com/photo-1626954079979-ec4f7b05e032?auto=format&fit=crop&w=700&q=70" alt="Recogido con adornos" loading="lazy" /><figcaption>Recogidos</figcaption></figure>
+        <figure class="g reveal"><img src="https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?auto=format&fit=crop&w=700&q=70" alt="Cepillos y herramientas de peluquería" loading="lazy" /><figcaption>Herramientas</figcaption></figure>
+      </div>
+      <div class="gallery__foot">
+        <a href="#" class="link">Más trabajos en Instagram — @nacar.studio</a>
+      </div>
+    </section>
+
+    <!-- ============ HORARIO EN TIEMPO REAL ============ -->
+    <section class="section" id="horario">
+      <div class="live">
+        <div class="live__now">
+          <p class="label reveal">05 — Horario en tiempo real</p>
+          <p class="live__state" data-live-state>Abierto</p>
+          <p class="live__clock"><span data-live-clock>--:--</span> <span class="live__tz">Hora en Cádiz</span></p>
+          <p class="body body--sm" data-live-sub>Cargando horario…</p>
+          <div class="dayline" aria-hidden="true">
+            <div class="dayline__track" data-dayline></div>
+            <div class="dayline__now" data-dayline-now></div>
+            <div class="dayline__ticks"><span>08</span><span>12</span><span>16</span><span>20</span><span>22</span></div>
+          </div>
+        </div>
+        <div class="live__week">
+          <table class="week">
+            <caption class="label">Semana</caption>
+            <tbody data-week>
+              <tr data-day="1"><th>Lunes</th><td>Cerrado</td></tr>
+              <tr data-day="2"><th>Martes</th><td>10:00–14:00 · 16:00–20:30</td></tr>
+              <tr data-day="3"><th>Miércoles</th><td>10:00–14:00 · 16:00–20:30</td></tr>
+              <tr data-day="4"><th>Jueves</th><td>10:00–20:30</td></tr>
+              <tr data-day="5"><th>Viernes</th><td>10:00–20:30</td></tr>
+              <tr data-day="6"><th>Sábado</th><td>09:30–15:00</td></tr>
+              <tr data-day="0"><th>Domingo</th><td>Cerrado</td></tr>
+            </tbody>
+          </table>
+          <p class="micro">* Festivos nacionales cerrado. Agosto: consultar.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CITA ============ -->
+    <section class="section" id="cita">
+      <div class="section__head">
+        <p class="label reveal">06 — Pedir cita</p>
+        <h2 class="h-display reveal">Tu hueco,<br />en cuatro pasos.</h2>
+        <p class="body body--sm reveal">Sin llamadas ni esperas. Eliges, confirmas y te llega el recordatorio.</p>
+      </div>
+
+      <div class="booking" data-booking>
+        <ol class="steps" data-steps>
+          <li class="is-active" data-step-ind="1"><span>01</span> Servicio</li>
+          <li data-step-ind="2"><span>02</span> Profesional</li>
+          <li data-step-ind="3"><span>03</span> Día y hora</li>
+          <li data-step-ind="4"><span>04</span> Tus datos</li>
+        </ol>
+
+        <div class="booking__body">
+          <!-- Paso 1 -->
+          <div class="step is-active" data-step="1">
+            <p class="step__q">¿Qué te hacemos?</p>
+            <div class="choices" data-choices-services>
+              <noscript><p class="body body--sm">Activa JavaScript para reservar online o llámanos al +34 956 000 000.</p></noscript>
+            </div>
+          </div>
+
+          <!-- Paso 2 -->
+          <div class="step" data-step="2">
+            <p class="step__q">¿Con quién?</p>
+            <div class="choices choices--team" data-choices-team></div>
+          </div>
+
+          <!-- Paso 3 -->
+          <div class="step" data-step="3">
+            <p class="step__q">¿Cuándo te viene bien?</p>
+            <div class="days" data-days></div>
+            <div class="slots-wrap">
+              <p class="slots__legend"><span class="lg lg--free"></span> Libre <span class="lg lg--busy"></span> Ocupado</p>
+              <div class="slots" data-slots></div>
+            </div>
+          </div>
+
+          <!-- Paso 4 -->
+          <div class="step" data-step="4">
+            <p class="step__q">Últimos datos.</p>
+            <!-- Web3Forms: la clave (access key) se pone en lib/manifest.js -->
+            <form class="form" data-form novalidate>
+              <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+              <label class="field"><span>Nombre</span><input name="name" type="text" autocomplete="name" required /></label>
+              <label class="field"><span>Teléfono</span><input name="phone" type="tel" autocomplete="tel" inputmode="tel" pattern="[0-9 +]{9,15}" required /></label>
+              <label class="field"><span>Email (opcional)</span><input name="email" type="email" autocomplete="email" /></label>
+              <label class="field field--full"><span>Algo que debamos saber</span><input name="notes" type="text" placeholder="Alergias, referencia, largo actual…" /></label>
+              <label class="check field--full"><input type="checkbox" name="privacy" value="Aceptada" required /> <span>Acepto la política de privacidad y que me contactéis para recordar la cita.</span></label>
+            </form>
+          </div>
+
+          <!-- Confirmación -->
+          <div class="step" data-step="5">
+            <p class="label">Cita reservada</p>
+            <p class="confirm__title">Te esperamos.</p>
+            <dl class="summary" data-confirm></dl>
+            <p class="send-status" data-send-status></p>
+            <div class="confirm__actions">
+              <a class="btn btn--filled" data-wa target="_blank" rel="noopener">Confirmar por WhatsApp</a>
+              <a class="btn btn--ghost" data-gcal target="_blank" rel="noopener">Añadir a Google Calendar</a>
+              <button class="btn btn--ghost" type="button" data-restart>Otra cita</button>
+            </div>
+          </div>
+        </div>
+
+        <aside class="booking__side">
+          <p class="label">Resumen</p>
+          <dl class="summary" data-summary>
+            <div><dt>Servicio</dt><dd data-sum="service">—</dd></div>
+            <div><dt>Profesional</dt><dd data-sum="stylist">—</dd></div>
+            <div><dt>Día</dt><dd data-sum="date">—</dd></div>
+            <div><dt>Hora</dt><dd data-sum="time">—</dd></div>
+            <div><dt>Duración</dt><dd data-sum="duration">—</dd></div>
+            <div><dt>Precio</dt><dd data-sum="price">—</dd></div>
+          </dl>
+          <hr class="dash" />
+          <div class="booking__nav">
+            <button class="btn btn--ghost" type="button" data-prev disabled>Atrás</button>
+            <button class="btn btn--filled" type="button" data-next disabled>Continuar</button>
+          </div>
+          <p class="micro">* Puedes cancelar gratis hasta 24 h antes.</p>
+        </aside>
+      </div>
+
+      <div class="mine" data-mine hidden>
+        <p class="label">Tus próximas citas</p>
+        <ul data-mine-list></ul>
+      </div>
+    </section>
+
+    <!-- ============ BONOS Y REGALOS (pago online) ============ -->
+    <section class="section" id="bonos">
+      <div class="section__head">
+        <p class="label reveal">07 — Bonos y regalos</p>
+        <h2 class="h-display reveal">Págalo hoy,<br />úsalo cuando quieras.</h2>
+        <p class="body body--sm reveal">Pago seguro con tarjeta, Apple Pay o Google Pay. Te llega al momento por email y WhatsApp, listo para regalar.</p>
+      </div>
+      <div class="bonos" data-bonos></div>
+    </section>
+
+    <!-- ============ TIENDA ============ -->
+    <section class="section" id="tienda">
+      <div class="section__head">
+        <p class="label reveal">08 — Tienda</p>
+        <h2 class="h-display reveal">Lo que usamos,<br />para tu casa.</h2>
+        <p class="body body--sm reveal">Recogida gratis en el estudio. Envío a domicilio 3,90 € — gratis a partir de 45 €.</p>
+      </div>
+      <div class="tabs reveal" role="group" aria-label="Filtrar productos" data-shop-filters></div>
+      <div class="shop" data-shop></div>
+    </section>
+
+    <!-- ============ AGENDA (eventos) ============ -->
+    <section class="section" id="agenda">
+      <div class="section__head">
+        <p class="label reveal">09 — Agenda</p>
+        <h2 class="h-display reveal">Pasan cosas<br />en el estudio.</h2>
+        <p class="body body--sm reveal">Talleres, noches de color y masterclass. Toca un día marcado para apuntarte.</p>
+      </div>
+      <div class="agenda">
+        <div class="cal reveal">
+          <div class="cal__head">
+            <button type="button" class="cal__nav" aria-label="Mes anterior" data-cal-prev>←</button>
+            <p class="cal__title" data-cal-title></p>
+            <button type="button" class="cal__nav" aria-label="Mes siguiente" data-cal-next>→</button>
+          </div>
+          <div class="cal__week" aria-hidden="true"><span>L</span><span>M</span><span>X</span><span>J</span><span>V</span><span>S</span><span>D</span></div>
+          <div class="cal__grid" data-cal-grid></div>
+        </div>
+        <div class="events" data-event-list aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ============ OFERTAS PROGRAMADAS ============ -->
+    <section class="section" id="ofertas">
+      <div class="section__head">
+        <p class="label reveal">10 — Ofertas programadas</p>
+        <h2 class="h-display reveal">Cada oferta,<br />en su fecha.</h2>
+        <p class="body body--sm reveal">El estudio las deja programadas y la web las activa y retira sola: la barra de arriba y los precios de tienda y bonos cambian el día que toca.</p>
+      </div>
+      <div class="offers">
+        <div class="offers__sim reveal">
+          <label class="field"><span>Ver la web como si fuera el día</span><input type="date" data-sim-date /></label>
+          <button type="button" class="btn btn--ghost" data-sim-today>Volver a hoy</button>
+        </div>
+        <ol class="offers__list" data-offer-list></ol>
+      </div>
+    </section>
+
+    <!-- ============ DIAGNÓSTICO (función a medida) ============ -->
+    <section class="section" id="diagnostico">
+      <div class="section__head">
+        <p class="label reveal">11 — Diagnóstico capilar</p>
+        <h2 class="h-display reveal">Tres preguntas,<br />tu tratamiento.</h2>
+        <p class="body body--sm reveal">Te decimos qué servicio y qué producto van con tu pelo. Y lo reservas o lo compras desde aquí.</p>
+      </div>
+      <form class="quiz" data-quiz novalidate>
+        <fieldset class="quiz__q reveal">
+          <legend>01 — ¿Cómo es tu pelo?</legend>
+          <div class="quiz__opts">
+            <label class="pill"><input type="radio" name="tipo" value="liso" /> Liso</label>
+            <label class="pill"><input type="radio" name="tipo" value="ondulado" /> Ondulado</label>
+            <label class="pill"><input type="radio" name="tipo" value="rizado" /> Rizado</label>
+            <label class="pill"><input type="radio" name="tipo" value="fino" /> Fino</label>
+          </div>
+        </fieldset>
+        <fieldset class="quiz__q reveal">
+          <legend>02 — ¿Qué te preocupa más?</legend>
+          <div class="quiz__opts">
+            <label class="pill"><input type="radio" name="problema" value="encrespado" /> Encrespado</label>
+            <label class="pill"><input type="radio" name="problema" value="seco" /> Sequedad</label>
+            <label class="pill"><input type="radio" name="problema" value="color" /> Color apagado</label>
+            <label class="pill"><input type="radio" name="problema" value="forma" /> No tiene forma</label>
+          </div>
+        </fieldset>
+        <fieldset class="quiz__q reveal">
+          <legend>03 — ¿Cuánto tiempo le dedicas por la mañana?</legend>
+          <div class="quiz__opts">
+            <label class="pill"><input type="radio" name="tiempo" value="5" /> 5 min</label>
+            <label class="pill"><input type="radio" name="tiempo" value="15" /> 15 min</label>
+            <label class="pill"><input type="radio" name="tiempo" value="30" /> 30 min o más</label>
+          </div>
+        </fieldset>
+        <div class="quiz__foot reveal">
+          <button type="submit" class="btn btn--filled">Ver mi recomendación</button>
+          <p class="quiz__err" data-quiz-error hidden>Responde las tres preguntas.</p>
+        </div>
+        <div class="quiz__result" data-quiz-result hidden></div>
+      </form>
+    </section>
+
+    <!-- ============ OPINIONES ============ -->
+    <section class="section" id="opiniones">
+      <div class="section__head">
+        <p class="label reveal">12 — Opiniones</p>
+        <h2 class="h-display reveal">4,9 sobre 5.</h2>
+        <p class="body body--sm reveal">Más de 380 reseñas en Google.</p>
+      </div>
+      <div class="quotes">
+        <blockquote class="quote reveal">
+          <p>“Llevaba años buscando a alguien que entendiera mi rizo. Inés lo entendió en diez minutos.”</p>
+          <footer>— Carmen R. · Corte curly</footer>
+        </blockquote>
+        <blockquote class="quote reveal">
+          <p>“El balayage más natural que me han hecho. Y crece sin que se note la raíz.”</p>
+          <footer>— Paula M. · Mechas</footer>
+        </blockquote>
+        <blockquote class="quote reveal">
+          <p>“Reservé desde el móvil a las once de la noche. A las diez de la mañana estaba sentado.”</p>
+          <footer>— Javier T. · Corte + barba</footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section" id="faq">
+      <div class="faq">
+        <div>
+          <p class="label reveal">13 — Preguntas</p>
+          <h2 class="h-heading reveal">Antes de<br />venir.</h2>
+        </div>
+        <div class="faq__list">
+          <details class="reveal"><summary>¿Puedo cambiar o cancelar mi cita?</summary><p>Sí, gratis hasta 24 horas antes. Escríbenos por WhatsApp o llámanos.</p></details>
+          <details class="reveal"><summary>¿Cómo se paga?</summary><p>Efectivo, tarjeta y Bizum. No pedimos señal salvo en servicios de novia.</p></details>
+          <details class="reveal"><summary>¿Hacéis prueba de color?</summary><p>Sí. Para cambios grandes hacemos una prueba de mechón y un diagnóstico sin coste.</p></details>
+          <details class="reveal"><summary>¿Hay aparcamiento cerca?</summary><p>Parking de Santa Bárbara y de San Juan de Dios, a cinco minutos andando.</p></details>
+          <details class="reveal"><summary>¿Vendéis tarjetas regalo?</summary><p>Sí, de cualquier importe o servicio. Pídela en el estudio o por WhatsApp.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACTO ============ -->
+    <section class="section" id="contacto">
+      <div class="contact">
+        <div class="contact__info">
+          <p class="label reveal">14 — Contacto</p>
+          <h2 class="h-display reveal">Ven a<br />vernos.</h2>
+          <dl class="contact__list reveal">
+            <div><dt>Dirección</dt><dd data-addr>Calle del Ejemplo 8, 11005 Cádiz</dd></div>
+            <div><dt>Teléfono</dt><dd><a href="tel:+34956000000" class="link" data-phone>+34 956 000 000</a></dd></div>
+            <div><dt>WhatsApp</dt><dd><a href="https://wa.me/34644144961" class="link" target="_blank" rel="noopener" data-wa-link>Escríbenos</a></dd></div>
+            <div><dt>Email</dt><dd><a href="mailto:hola@nacarstudio.es" class="link" data-mail>hola@nacarstudio.es</a></dd></div>
+            <div><dt>Bus</dt><dd>Líneas 1 y 7 · Parada Plaza de España</dd></div>
+          </dl>
+          <a href="https://www.google.com/maps/search/?api=1&query=Plaza+de+San+Juan+de+Dios+Cadiz" class="btn btn--ghost reveal" target="_blank" rel="noopener">Cómo llegar</a>
+        </div>
+        <div class="contact__map reveal">
+          <iframe title="Mapa de ubicación" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=-6.2985%2C36.5265%2C-6.2875%2C36.5330&amp;layer=mapnik&amp;marker=36.52985%2C-6.29320"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <p class="footer__word">Nácar</p>
+    <div class="footer__row">
+      <span>© 2026 Nácar Studio</span>
+      <a href="#">Aviso legal</a>
+      <a href="#">Privacidad</a>
+      <a href="#">Cookies</a>
+      <span class="footer__credit">Web diseñada por <a href="#" class="ember">Tu estudio</a></span>
+    </div>
+    <p class="legal">* Web modelo. Nombres, precios, opiniones y datos de contacto son de ejemplo. Fotografías de Unsplash — créditos en <a href="../creditos.html">créditos</a>.</p>
+  </footer>
+
+  <a href="#cita" class="fab" data-fab>Pedir cita</a>
+
+  <!-- ============ CARRITO ============ -->
+  <dialog class="drawer" data-cart aria-labelledby="cart-title">
+    <div class="drawer__in">
+      <div class="drawer__head">
+        <p class="h-heading" id="cart-title">Carrito</p>
+        <button type="button" class="btn btn--ghost btn--sm" data-cart-close>Cerrar</button>
+      </div>
+      <hr class="dash" />
+      <p class="drawer__empty" data-cart-empty>Tu carrito está vacío.</p>
+      <ul class="cart-items" data-cart-items></ul>
+      <div data-cart-foot>
+        <fieldset class="delivery">
+          <legend class="label">Entrega</legend>
+          <label class="check"><input type="radio" name="entrega" value="recogida" checked /> <span>Recoger en el estudio — gratis</span></label>
+          <label class="check"><input type="radio" name="entrega" value="envio" /> <span>Envío a domicilio — <b data-ship-price>3,90 €</b></span></label>
+        </fieldset>
+        <dl class="summary" data-cart-totals></dl>
+        <button type="button" class="btn btn--filled drawer__pay" data-cart-pay>Pagar</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- ============ PAGO ONLINE (simulado, como Stripe) ============ -->
+  <dialog class="pay" data-checkout aria-labelledby="pay-title">
+    <form method="dialog" class="pay__in">
+      <button class="pay__close" value="cerrar" aria-label="Cerrar">×</button>
+      <div class="pay__sum">
+        <p class="label">Nácar Studio — Pago seguro</p>
+        <p class="pay__name" id="pay-title" data-co-name></p>
+        <p class="pay__amount" data-co-amount></p>
+        <ul class="pay__lines" data-co-lines></ul>
+      </div>
+      <div class="pay__body" data-co-pay>
+        <p class="label">Método de pago</p>
+        <div class="quiz__opts">
+          <label class="pill"><input type="radio" name="metodo" value="Tarjeta" checked /> Tarjeta</label>
+          <label class="pill"><input type="radio" name="metodo" value="Apple Pay" /> Apple Pay</label>
+          <label class="pill"><input type="radio" name="metodo" value="Google Pay" /> Google Pay</label>
+        </div>
+        <p class="pay__demo">Modo demostración: no se piden datos de tarjeta ni se cobra nada. En la web real, el pago lo procesa Stripe.</p>
+        <button type="button" class="btn btn--filled pay__btn" data-co-confirm></button>
+      </div>
+      <div class="pay__done" data-co-done hidden>
+        <p class="confirm__title">Pagado.</p>
+        <p class="pay__demo" data-co-receipt></p>
+        <div class="confirm__actions" data-co-extra></div>
+        <button class="btn btn--ghost" value="cerrar">Volver</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div class="toast" role="status" aria-live="polite" data-toast></div>
+
+  <!-- Barra de la demo: planes de LocalDev -->
+  <nav class="plan-strip" aria-label="Modelos de los planes">
+    <span>Plan <b>Avanzado</b></span>
+    <a href="../esencial/index.html">Esencial</a>
+    <a href="../profesional/index.html">Profesional</a>
+    <a href="../avanzado/index.html" aria-current="page">Avanzado</a>
+    <a href="../../../index.html#precios">LocalDev ↗</a>
+  </nav>
+</body>
+</html>
