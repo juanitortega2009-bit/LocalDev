@@ -607,31 +607,73 @@
 .tier__text { margin-bottom: 22px; }
 .tier__list {
   display: grid;
-  gap: 10px;
   margin: 0 0 32px;
-  padding: 22px 0 0;
+  padding: 6px 0 0;
   border-top: 1px solid rgba(255,255,255,.1);
   list-style: none;
   font-size: .9375rem;
 }
 .tier__list li {
   position: relative;
-  padding-left: 24px;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 9px 0 9px 26px;
+  border-bottom: 1px solid rgba(255,255,255,.06);
   color: var(--text-heading);
   font-weight: 300;
-  line-height: 1.45;
+  line-height: 1.4;
 }
 .tier__list li::before {
   content: "";
   position: absolute;
   left: 2px;
-  top: .4em;
+  top: calc(9px + .4em);
   width: 11px;
   height: 6px;
   border-left: 2px solid currentColor;
   border-bottom: 2px solid currentColor;
   transform: rotate(-45deg);
+}
+.tier__list li.is-no {
+  color: var(--text-muted);
   opacity: .7;
+}
+.tier__list li.is-no::before {
+  top: calc(9px + .7em);
+  width: 12px;
+  height: 0;
+  border-left: 0;
+  border-bottom-width: 2px;
+  transform: none;
+}
+.tier__qty {
+  flex: none;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: rgba(255,255,255,.08);
+  color: var(--text-heading);
+  font-size: .75rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+.tier--featured .tier__qty { background: rgba(255,255,255,.14); }
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+/* Las filas de las tres tarjetas quedan alineadas, como una tabla */
+@supports (grid-template-rows: subgrid) {
+  @media (min-width: 861px) {
+    .tiers { grid-template-rows: repeat(13, auto); row-gap: 0; }
+    .tier { display: grid; grid-row: span 13; grid-template-rows: subgrid; row-gap: 0; }
+    .tier__list { grid-row: span 9; grid-template-rows: subgrid; }
+  }
 }
 .tiers__note {
   max-width: 640px;
@@ -787,3 +829,30 @@
   .footer__inner { flex-direction: column; align-items: flex-start; }
   .footer { padding-bottom: 96px; }
 }
+
+/* Color de cada plan de mantenimiento */
+.tier--basico { --tier-accent: var(--tier-basico); }
+.tier--plus   { --tier-accent: var(--tier-plus); }
+.tier--pro    { --tier-accent: var(--tier-pro); }
+.tier[class*="tier--"] {
+  border-color: color-mix(in srgb, var(--tier-accent) 22%, transparent);
+  background:
+    radial-gradient(120% 60% at 0% 0%, color-mix(in srgb, var(--tier-accent) 16%, transparent), transparent 70%),
+    var(--surface);
+}
+.tier.tier--featured { border-color: color-mix(in srgb, var(--tier-accent) 75%, transparent); }
+.tier[class*="tier--"] .tier__name { color: var(--tier-accent); }
+.tier[class*="tier--"] .tier__badge {
+  border-color: color-mix(in srgb, var(--tier-accent) 55%, transparent);
+  background: color-mix(in srgb, var(--tier-accent) 18%, transparent);
+  color: var(--tier-accent);
+}
+.tier[class*="tier--"] .tier__list { border-top-color: color-mix(in srgb, var(--tier-accent) 30%, transparent); }
+.tier[class*="tier--"] .tier__list li.is-yes::before { border-color: var(--tier-accent); }
+.tier[class*="tier--"] .tier__qty {
+  background: color-mix(in srgb, var(--tier-accent) 20%, transparent);
+  color: var(--tier-accent);
+}
+.tier[class*="tier--"] .tier__cta.btn--ghost { border-color: color-mix(in srgb, var(--tier-accent) 70%, transparent); }
+.tier[class*="tier--"] .tier__cta.btn--ghost:hover { background: color-mix(in srgb, var(--tier-accent) 14%, transparent); }
+.tier--featured .tier__cta.btn--primary { background: var(--tier-accent); border-color: var(--tier-accent); color: var(--ink); }
